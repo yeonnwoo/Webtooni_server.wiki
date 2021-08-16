@@ -1,7 +1,7 @@
 Welcome to the Webtooni_server wiki!
 
 ## 이슈
-- [jenkins 메모리](https://github.com/yeonnwoo/Webtooni_server/wiki/jenkins-%EB%A9%94%EB%AA%A8%EB%A6%AC)
+- [jenkins 메모리 부족](https://github.com/yeonnwoo/Webtooni_server/wiki/jenkins-%EB%A9%94%EB%AA%A8%EB%A6%AC)
 - [CI/CD 구조 변경](https://github.com/yeonnwoo/Webtooni_server/wiki/CI-CD-%EA%B5%AC%EC%A1%B0-%EB%B3%80%EA%B2%BD)
 - Result Aggregation 요거 관련
 
