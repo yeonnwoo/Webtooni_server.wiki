@@ -6,4 +6,4 @@ Welcome to the Webtooni_server wiki!
 - Result Aggregation 요거 관련
 
 ## 성능 개선
-- query 개선(https://github.com/yeonnwoo/Webtooni_server/wiki/%ED%8E%98%EC%9D%B4%EC%A7%80)
+- [query 개선](https://github.com/yeonnwoo/Webtooni_server/wiki/%ED%8E%98%EC%9D%B4%EC%A7%80)
