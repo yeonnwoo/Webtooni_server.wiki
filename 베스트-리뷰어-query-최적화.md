@@ -1,6 +1,6 @@
 ## 베스트 리뷰어 query 최적화
 #### QueryDsl 사용 / Jmeter로 부하 테스트 진행
-#### Query - review 작성한 개수가 많은 user, user가 작성한 review 총 개수, review의 전체 like 수를 조회
+#### Query - review 작성한 개수가 많은 user / user가 작성한 review 총 개수 / review의 전체 like 수를 조회
 - (기존) - 작성한 review가 가장 많은 user를 내림차순으로 가져와 user로 리뷰를 찾아와 루프돌며 like수 합산
 - (변경) - user/reivew개수/like개수 한 번에 조회하는 query로 변경
 - (효과) - 부하 테스트에서 기존 응답속도 1250msec에서 395로 개선
