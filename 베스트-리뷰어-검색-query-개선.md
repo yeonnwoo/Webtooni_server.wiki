@@ -5,7 +5,6 @@
 - (변경) - user/reivew개수/like개수 한 번에 조회하는 query로 변경
 - (효과) - 부하 테스트에서 기존 응답속도 1250msec에서 395로 개선
 
-- 나쁜 냄새가 나는 코드를 지속적으로 리팩토링합니다.
 #### <기존>
 <img src="https://user-images.githubusercontent.com/85449777/129854927-b9350fc7-2cb2-4e52-b2e5-e6602150dcb5.png" width="60%">
 
