@@ -1,9 +1,9 @@
 ## 베스트 리뷰어 query 최적화
-#### queryDsl 사용 / Jmeter로 스트레스 테스트 진행
+#### queryDsl 사용 / Jmeter로 부하 테스트 진행
 ##### query - review 작성한 개수가 많은 user와 user가 작성한 review 개수, review의 like 수를 조회
-##### (기존) 작성한 review가 가장 많은 user를 내림차순으로 가져와 user로 리뷰를 찾아와 루프돌며 like수 합산
-##### (변경) user/reivew개수/like개수 한 번에 조회하는 query로 변경
-##### (효과) 
+#####   (기존) - 작성한 review가 가장 많은 user를 내림차순으로 가져와 user로 리뷰를 찾아와 루프돌며 like수 합산
+#####   (변경) - user/reivew개수/like개수 한 번에 조회하는 query로 변경
+#####   (효과) - 부하 테스트에서 기존 응답속도 1250msec에서 395로 개선
 
 #### <기존>
 <img src="https://user-images.githubusercontent.com/85449777/129854927-b9350fc7-2cb2-4e52-b2e5-e6602150dcb5.png" width="60%">
