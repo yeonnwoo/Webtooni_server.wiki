@@ -8,14 +8,14 @@
 
 
 
-### 기존 코드
+### <기존 코드>
 
 <img src="https://user-images.githubusercontent.com/85449777/131461528-c2452eea-641f-4b79-85ad-db431843a225.png" width="450px" height=auto>
 
 <img src="https://user-images.githubusercontent.com/85449777/131461588-c3214f1e-729d-442f-b143-53c0cd7abdd0.png" width="450px" height=auto>
 
 
-### 개선 후
+### <개선 후>
 Query 1회 발생, dto로 mapping하는 과정만 있음
 
 <img src="https://user-images.githubusercontent.com/85449777/131461715-366ec2d1-9370-45f2-b4be-e71077be88db.png" width="450px" height=auto>
@@ -24,5 +24,5 @@ Query 1회 발생, dto로 mapping하는 과정만 있음
 
 ### 비교
 응답 속도상으로는 큰 차이가 없으나 웹툰 데이터가 늘어난다면 속도에서 이점을 가질 것으로 생각됨
-<img src="https://user-images.githubusercontent.com/85449777/131464221-bfeede3e-ff22-4087-8289-32520003b114.png" width="600px" height=auto>
+<img src="https://user-images.githubusercontent.com/85449777/131464221-bfeede3e-ff22-4087-8289-32520003b114.png" width="800px" height=auto>
 
