@@ -9,16 +9,17 @@
 
 ### 기존 코드
 
-<img src="https://user-images.githubusercontent.com/85449777/131461528-c2452eea-641f-4b79-85ad-db431843a225.png" width="400px" height=auto><img src="https://user-images.githubusercontent.com/85449777/131461588-c3214f1e-729d-442f-b143-53c0cd7abdd0.png" width="400px" height=auto>
+<img src="https://user-images.githubusercontent.com/85449777/131461528-c2452eea-641f-4b79-85ad-db431843a225.png" width="450px" height=auto
+<img src="https://user-images.githubusercontent.com/85449777/131461588-c3214f1e-729d-442f-b143-53c0cd7abdd0.png" width="450px" height=auto>
 
 
 ### 개선 후
 Query 1회 발생, dto로 mapping하는 과정만 있음
 
-<img src="https://user-images.githubusercontent.com/85449777/131461715-366ec2d1-9370-45f2-b4be-e71077be88db.png" width="400px" height=auto><img src="https://user-images.githubusercontent.com/85449777/131461762-a084890b-b101-4f5b-9823-f65e87669414.png" width="400px" height=auto>
+<img src="https://user-images.githubusercontent.com/85449777/131461715-366ec2d1-9370-45f2-b4be-e71077be88db.png" width="450px" height=auto><img src="https://user-images.githubusercontent.com/85449777/131461762-a084890b-b101-4f5b-9823-f65e87669414.png" width="450px" height=auto>
 
 
 ### 비교
 응답 속도상으로는 큰 차이가 없으나 웹툰 데이터가 늘어난다면 속도에서 이점을 가질 것으로 생각됨
-<img src="ttps://user-images.githubusercontent.com/85449777/131462332-ce36d739-e223-4432-8f0c-b01da5503104.png" width="400px" height=auto>
+<img src="ttps://user-images.githubusercontent.com/85449777/131462332-ce36d739-e223-4432-8f0c-b01da5503104.png" width="600px" height=auto>
 
