@@ -7,6 +7,8 @@
  개선 : Querydsl Result Aggregation을 사용하여 webtoon과 함께 해당 웹툰에 대한 장르를 list로 함께 가지고 옴
 
 
+
+
 ### 기존 코드
 
 <img src="https://user-images.githubusercontent.com/85449777/131461528-c2452eea-641f-4b79-85ad-db431843a225.png" width="450px" height=auto>
