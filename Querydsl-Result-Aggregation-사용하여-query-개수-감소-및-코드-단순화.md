@@ -3,9 +3,9 @@
 
 
 하나의 웹툰이 2개의 장르를 가지고 있어 Webtoon 조회시마다 WebtoonGenre 테이블과 Genre 테이블 join하여 데이터 가져옴
-기존 코드는 웹툰을 찾아온 뒤 WebtoonGenre 테이블에서 웹툰으로 장르 조회하여 query 2회 발생 및 genre들을 list로 다시 묶어야해서 코드가 복잡함
- 개선 : Querydsl Result Aggregation을 사용하여 webtoon과 함께 해당 웹툰에 대한 장르를 list로 함께 가지고 옴
-
+- (기존) - 웹툰을 찾아온 뒤 WebtoonGenre 테이블에서 웹툰으로 장르 조회하여 query 2회 발생 및 genre들을 list로 다시 묶어야해서 코드가 복잡함
+- (변경) - Querydsl Result Aggregation을 사용하여 webtoon과 함께 해당 웹툰에 대한 장르를 list로 함께 가지고 옴
+- (효과) - Query개수 감소 및 코드 단순화
 
 
 
