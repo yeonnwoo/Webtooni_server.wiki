@@ -1,5 +1,5 @@
 ### 웹툰 객체와 장르는 다:다 연관관계로 jointable을 두어 1:다, 다:1로 DB 구성
-<img src="https://user-images.githubusercontent.com/85449777/131459295-93782f33-a68f-4b14-9a97-d49545c0409e.png" width="400px" height=auto>
+<img src="https://user-images.githubusercontent.com/85449777/131459295-93782f33-a68f-4b14-9a97-d49545c0409e.png" width="500px" height=auto>
 
 하나의 웹툰이 2개의 장르를 가지고 있어 Webtoon 조회시마다 WebtoonGenre 테이블과 Genre 테이블 join하여 데이터 가져옴
 - (기존) - 웹툰을 찾아온 뒤 웹툰으로 장르를 재조회하여 query 2회 발생 및 genre들을 list로 다시 묶어야해서 코드가 복잡함
