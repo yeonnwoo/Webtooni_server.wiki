@@ -9,14 +9,16 @@
 
 ### 기존 코드
 
-<img src="https://user-images.githubusercontent.com/85449777/131461528-c2452eea-641f-4b79-85ad-db431843a225.png" width="450px" height=auto
+<img src="https://user-images.githubusercontent.com/85449777/131461528-c2452eea-641f-4b79-85ad-db431843a225.png" width="450px" height=auto>
+
 <img src="https://user-images.githubusercontent.com/85449777/131461588-c3214f1e-729d-442f-b143-53c0cd7abdd0.png" width="450px" height=auto>
 
 
 ### 개선 후
 Query 1회 발생, dto로 mapping하는 과정만 있음
 
-<img src="https://user-images.githubusercontent.com/85449777/131461715-366ec2d1-9370-45f2-b4be-e71077be88db.png" width="450px" height=auto><img src="https://user-images.githubusercontent.com/85449777/131461762-a084890b-b101-4f5b-9823-f65e87669414.png" width="450px" height=auto>
+<img src="https://user-images.githubusercontent.com/85449777/131461715-366ec2d1-9370-45f2-b4be-e71077be88db.png" width="450px" height=auto>
+<img src="https://user-images.githubusercontent.com/85449777/131461762-a084890b-b101-4f5b-9823-f65e87669414.png" width="450px" height=auto>
 
 
 ### 비교
