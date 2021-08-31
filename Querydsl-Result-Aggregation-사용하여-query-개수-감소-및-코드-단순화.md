@@ -24,6 +24,5 @@ Query 1회 발생, dto로 mapping하는 과정만 있음
 
 ### 비교
 응답 속도상으로는 큰 차이가 없으나 웹툰 데이터가 늘어난다면 속도에서 이점을 가질 것으로 생각됨
-<img src="ttps://user-images.githubusercontent.com/85449777/131462332-ce36d739-e223-4432-8f0c-b01da5503104.png" width="600px" height=auto>
-## 하하
+<img src="https://user-images.githubusercontent.com/85449777/131464221-bfeede3e-ff22-4087-8289-32520003b114.png" width="600px" height=auto>
 
