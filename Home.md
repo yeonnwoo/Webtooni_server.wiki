@@ -7,5 +7,6 @@ Welcome to the Webtooni_server wiki!
 
 ## 성능 개선
 - [베스트 리뷰어 query 최적화](https://github.com/yeonnwoo/Webtooni_server/wiki/%EB%B2%A0%EC%8A%A4%ED%8A%B8-%EB%A6%AC%EB%B7%B0%EC%96%B4-query-%EC%B5%9C%EC%A0%81%ED%99%94)
+- 스트레스 테스트
 - 로드밸런싱
 - scale out
