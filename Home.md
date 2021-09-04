@@ -1,7 +1,7 @@
 Welcome to the Webtooni_server wiki!
 
 ## Business Rule
-- [용어정리](https://github.com/yeonnwoo/Webtooni_server/wiki/Business-Rule-(%EC%9A%A9%EC%96%B4%EC%A0%95%EB%A6%AC)
+- [용어정리](https://github.com/yeonnwoo/Webtooni_server/wiki/Business-Rule-(%EC%9A%A9%EC%96%B4%EC%A0%95%EB%A6%AC))
 
 
 ## Issue
