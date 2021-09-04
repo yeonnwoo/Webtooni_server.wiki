@@ -1,6 +1,10 @@
 Welcome to the Webtooni_server wiki!
 
-## 이슈
+## Business Rule
+- 용어정리
+
+
+## Issue
 - [jenkins 메모리 부족](https://github.com/yeonnwoo/Webtooni_server/wiki/jenkins-%EB%A9%94%EB%AA%A8%EB%A6%AC)
 - [CI/CD 서버 구축과 배포](https://github.com/yeonnwoo/Webtooni_server/wiki/CI-CD-%EA%B5%AC%EC%A1%B0-%EB%B3%80%EA%B2%BD)
 - [Querydsl-JPA result aggregation 적용](https://github.com/yeonnwoo/Webtooni_server/wiki/Querydsl-Result-Aggregation-%EC%82%AC%EC%9A%A9%ED%95%98%EC%97%AC-query-%EA%B0%9C%EC%88%98-%EA%B0%90%EC%86%8C-%EB%B0%8F-%EC%BD%94%EB%93%9C-%EB%8B%A8%EC%88%9C%ED%99%94)
