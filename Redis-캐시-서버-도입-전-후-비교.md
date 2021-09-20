@@ -4,7 +4,32 @@
 
 ## 1. 스케쥴러를 사용하여 매일 자정 Cache를 초기화<br>
 
-![image](https://user-images.githubusercontent.com/50096655/132450290-6bc54b6f-11b3-4ef8-ae06-39064999153a.png)
+```java
+@EnableScheduling
+@Configuration
+@RequiredArgsConstructor
+public class Scheduler {
+
+    private final RedisTemplate redisTemplate;
+    private final WebtoonService webtoonService;
+
+    @Scheduled(cron = "0 0 0 * * *")
+    public void redisConnectionTest() {
+        //redis cache 삭제
+        redisTemplate.delete("bestReviewerWebtoon");
+        redisTemplate.delete("WeeklyTotalRankV2");
+        redisTemplate.delete("naverRank");
+        redisTemplate.delete("kakaoRank");
+
+        //caching
+        BestReviewerWebtoonResponseDto bestReviewerWebtoon = webtoonService
+            .getBestReviewerWebtoon();
+        Set<RankTotalResponseDto> monthTotalRank = webtoonService.getWeeklyTotalRank();
+        List<PlatformRankResponseDto> monthNaverRank = webtoonService.getNaverRank();
+        List<PlatformRankResponseDto> monthKakaoRank = webtoonService.getKakaoRank();
+    }
+}
+```
 
 <br>
 
